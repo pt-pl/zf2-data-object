@@ -4,9 +4,9 @@ namespace DataObject\Structure;
 
 use DataObject\Exception,
 	DataObject\Factory,
-	Zend\Db\Sql\Sql,
-	Zend\Db\Sql\Update,
-	Zend\Db\Sql\Where;
+	Laminas\Db\Sql\Sql,
+	Laminas\Db\Sql\Update,
+	Laminas\Db\Sql\Where;
 
 /**
  * Extended structure for language factories
@@ -22,7 +22,7 @@ trait ExtendedLangFactoryTrait
 	/**
 	 * Base join where with lang
 	 *
-	 * @var	Zend\Db\Sql\Where
+	 * @var	Laminas\Db\Sql\Where
 	 */
 	private $_oJoinWhere;
 

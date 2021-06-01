@@ -5,10 +5,10 @@ namespace DataObject\Structure;
 use DataObject\Exception,
 	DataObject\Factory,
 	DataObject\Helper\MultitableTrait,
-	Zend\Db\Sql\Expression,
-	Zend\Db\Sql\Insert,
-	Zend\Db\Sql\Sql,
-	Zend\Db\Sql\Update;
+	Laminas\Db\Sql\Expression,
+	Laminas\Db\Sql\Insert,
+	Laminas\Db\Sql\Sql,
+	Laminas\Db\Sql\Update;
 
 trait ExtendedFactoryTrait
 {
@@ -24,7 +24,7 @@ trait ExtendedFactoryTrait
 	/**
 	 * Where statement for join
 	 *
-	 * @var Zend\Db\Sql\Where
+	 * @var Laminas\Db\Sql\Where
 	 */
 	private $_oBaseJoin;
 
@@ -197,7 +197,7 @@ trait ExtendedFactoryTrait
 	/**
 	 * Return where for join
 	 *
-	 * @return	Zend\Db\Sql\Where
+	 * @return	Laminas\Db\Sql\Where
 	 */
 	private function getBaseJoin()
 	{

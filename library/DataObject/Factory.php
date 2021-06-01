@@ -2,14 +2,14 @@
 
 namespace DataObject;
 
-use Zend\Db\Adapter\Adapter,
-	Zend\Db\Sql\Expression,
-	Zend\Db\Sql\Delete,
-	Zend\Db\Sql\Insert,
-	Zend\Db\Sql\Select,
-	Zend\Db\Sql\Sql,
-	Zend\Db\Sql\Update,
-	Zend\Db\Sql\Where;
+use Laminas\Db\Adapter\Adapter,
+	Laminas\Db\Sql\Expression,
+	Laminas\Db\Sql\Delete,
+	Laminas\Db\Sql\Insert,
+	Laminas\Db\Sql\Select,
+	Laminas\Db\Sql\Sql,
+	Laminas\Db\Sql\Update,
+	Laminas\Db\Sql\Where;
 
 /**
  * Abstract class using to create factory for models
@@ -210,7 +210,7 @@ abstract class Factory
 	 * @param	array	$aOrder		array with order definition
 	 * @param	Where	$oWhere		where string or Where object
 	 * @param	mixed	$mOption	optional parameters sended to getPage()
-	 * @return	\Zend\Paginator\Paginator
+	 * @return	\Laminas\Paginator\Paginator
 	 */
 	public function getPaginator($iPage, $iCount, array $aOrder = [], Where $oWhere = null, $mOption = null)
 	{
@@ -233,7 +233,7 @@ abstract class Factory
 			$oInterface->setWhere($oWhere);
 		}
 
-		return (new \Zend\Paginator\Paginator($oInterface))
+		return (new \Laminas\Paginator\Paginator($oInterface))
 						->setCurrentPageNumber($iPage)
 						->setItemCountPerPage($iCount);
 	}
@@ -326,7 +326,7 @@ abstract class Factory
 	 * Perform SQL select and returns response object
 	 *
 	 * @param	Select	$oSelect	select definition
-	 * @return	\Zend\Db\ResultSet\ResultSet
+	 * @return	\Laminas\Db\ResultSet\ResultSet
 	 */
 	protected function _select(Select $oSelect)
 	{
@@ -407,10 +407,10 @@ abstract class Factory
 	/**
 	 * Executes given query
 	 *
-	 * @param	\Zend\Db\Sql\SqlInterface	$oQuery		query object
-	 * @return	\Zend\Db\ResultSet\Zend\Db\ResultSet
+	 * @param	\Laminas\Db\Sql\SqlInterface	$oQuery		query object
+	 * @return	\Laminas\Db\ResultSet\Laminas\Db\ResultSet
 	 */
-	protected function executeQuery(\Zend\Db\Sql\SqlInterface $oQuery)
+	protected function executeQuery(\Laminas\Db\Sql\SqlInterface $oQuery)
 	{
 		// wykonuje zapytanie
 		$oDb = self::getConnection();
@@ -444,7 +444,7 @@ abstract class Factory
 	 *
 	 * @param	mixed	$mFields	fields to select
 	 * @param	mixed	$mOption	additional options
-	 * @return	\Zend\Db\Sql\Select
+	 * @return	\Laminas\Db\Sql\Select
 	 */
 	protected function getSelect(array $aFields = ['*'], $mOption = null)
 	{

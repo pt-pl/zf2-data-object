@@ -2,10 +2,10 @@
 
 namespace DataObject\Paginator;
 
-use Zend\Db\Sql\Sql,
-	Zend\Db\Sql\Select,
-	Zend\Db\Sql\Where,
-	Zend\Paginator\Adapter\AdapterInterface,
+use Laminas\Db\Sql\Sql,
+	Laminas\Db\Sql\Select,
+	Laminas\Db\Sql\Where,
+	Laminas\Paginator\Adapter\AdapterInterface,
 	DataObject\Factory;
 
 /**

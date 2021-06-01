@@ -2,8 +2,8 @@
 
 namespace DataObject\Helper;
 
-use \Zend\Db\Sql\Sql,
-	\Zend\Db\Sql\Select,
+use \Laminas\Db\Sql\Sql,
+	\Laminas\Db\Sql\Select,
 	\DataObject\Factory;
 
 trait RawFactoryTrait

@@ -5,8 +5,8 @@ namespace DataObject\Type;
 use	DataObject\Exception,
 	DataObject\Factory,
 	DataObject\Helper\MultitableTrait,
-	Zend\Db\Sql\Expression,
-	Zend\Db\Sql\Select;
+	Laminas\Db\Sql\Expression,
+	Laminas\Db\Sql\Select;
 
 trait AggregateFactoryTrait
 {

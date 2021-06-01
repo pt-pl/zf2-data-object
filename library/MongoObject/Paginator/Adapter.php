@@ -7,7 +7,7 @@ namespace MongoObject\Paginator;
  *
  * @author Mateusz Juściński
  */
-class Adapter implements \Zend\Paginator\Adapter\AdapterInterface
+class Adapter implements \Laminas\Paginator\Adapter\AdapterInterface
 {
 	/**
 	 * Łączna ilość elementów w wynikach

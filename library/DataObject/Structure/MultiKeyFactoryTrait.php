@@ -2,7 +2,7 @@
 
 namespace DataObject\Structure;
 
-use Zend\Db\Sql\Where;
+use Laminas\Db\Sql\Where;
 
 trait MultiKeyFactoryTrait
 {

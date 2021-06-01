@@ -201,7 +201,7 @@ abstract class AbstractFactory
 	 * @param 	array	$aFields	required fields
 	 * @param	array	$aSort		sorting condisions
 	 * @param	array	$aOptions	additional options
-	 * @return	\Zend\Paginator\Paginator
+	 * @return	\Laminas\Paginator\Paginator
 	 */
 	public function getPaginator($iPage, $iCount, array $aQuery = [], array $aFields = null, array $aSort = [], array $aOptions = [])
 	{
@@ -214,7 +214,7 @@ abstract class AbstractFactory
 							$aOptions
 						);
 
-		return (new \Zend\Paginator\Paginator($oAdapter))
+		return (new \Laminas\Paginator\Paginator($oAdapter))
 						->setCurrentPageNumber($iPage)
 						->setItemCountPerPage($iCount);
 	}

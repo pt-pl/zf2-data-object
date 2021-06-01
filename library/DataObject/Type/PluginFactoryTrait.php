@@ -5,7 +5,7 @@ namespace DataObject\Type;
 use DataObject\DataObject,
 	DataObject\Exception,
 	DataObject\Helper\MultitableTrait,
-	Zend\Db\Sql\Select;
+	Laminas\Db\Sql\Select;
 
 /**
  * DataObject plugin factory
