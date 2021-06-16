@@ -3,9 +3,9 @@
 	"description": "DataObject for ZF2",
 	"license": "MIT",
 	"require": {
-		"zendframework/zendframework": "2.*"
+		"php": ">=5.6",
 	},
-	"version": "1.0",
+	"version": "1.2.0",
 	"autoload": {
 		"psr-0": {
 			"DataObject\\": "library/DataObject",
