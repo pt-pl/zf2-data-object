@@ -2,6 +2,8 @@
 
 namespace DataObject\Helper;
 
+use ReturnTypeWillChange;
+
 /**
  * Extended JSON serialization with dynamic fields filtering
  *
@@ -40,6 +42,7 @@ trait JsonSerializeTrait
 	 * (non-PHPdoc)
 	 * @see JsonSerializable::jsonSerialize()
 	 */
+    #[ReturnTypeWillChange]
 	public function jsonSerialize()
 	{
 		$aData = $this->_jsonSerialize();

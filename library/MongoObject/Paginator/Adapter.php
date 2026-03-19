@@ -83,7 +83,7 @@ class Adapter implements \Laminas\Paginator\Adapter\AdapterInterface
 	 *
 	 * @return	int
 	 */
-	public function count()
+	public function count(): int
 	{
 		if($this->iCount === null)
 		{
