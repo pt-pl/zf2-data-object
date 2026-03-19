@@ -131,33 +131,25 @@ trait ExtendedFactoryTrait
 			try
 			{
 				// Walidacja i konwersja INT pól
-				$sUpdateData = $aData[$sFieldName];
-				foreach($sUpdateData as $sKey => $mValue)
-				{
-					if($mValue === '' || $mValue === null)
-					{
-						$sUpdateData[$sKey] = 0; // Fix empty string dla INT
-					}
-					else if(is_bool($mValue))
-					{
-						$sUpdateData[$sKey] = (int) $mValue; // bool -> int
-					}
-				}
+				$aUpdateData = $aData[$sFieldName];
+                foreach($aUpdateData as $sKey => $mValue)
+                {
+                    if(is_bool($mValue))
+                    {
+                        $aUpdateData[$sKey] = (int) $mValue;
+                    }
+                }
 
-				$oUpdate = (new Update($this->_sTableName))->set($sUpdateData);
+				$oUpdate = (new Update($this->_sTableName))->set($aUpdateData);
 
-				// Fix where() - obsługa pojedynczego ID lub tablicy
-				if(is_array($mId))
-				{
-					foreach($mId as $id)
-					{
-						$oUpdate->where([$this->_sPrimaryKey => $id]);
-					}
-				}
-				else
-				{
-					$oUpdate->where([$this->_sPrimaryKey => $mId]);
-				}
+                if(is_array($mId))
+                {
+                    $oUpdate->where->in($this->_sPrimaryKey, $mId);
+                }
+                else
+                {
+                    $oUpdate->where([$this->_sPrimaryKey => $mId]);
+                }
 
 				$oDb  = Factory::getConnection();
 				$oSql = new Sql($oDb);

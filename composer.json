@@ -3,9 +3,9 @@
 	"description": "DataObject for ZF2",
 	"license": "MIT",
 	"require": {
-		"php": ">=5.6"
+		"php": ">=8.3"
 	},
-	"version": "1.2.0",
+	"version": "1.2.1",
 	"autoload": {
 		"psr-0": {
 			"DataObject\\": "library/DataObject",
